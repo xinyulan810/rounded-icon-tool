@@ -1,0 +1,6 @@
+# 编译产物不提交仓库，作为 GitHub Release 资产提供
+RoundedIconTool.exe
+
+# 本地备份/临时
+*.bak
+*.tmp
